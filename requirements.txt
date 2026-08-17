@@ -1,0 +1,23 @@
+# ── Interview Sensei — requirements.txt ──────────────────────────────────────
+# Install with: pip install -r requirements.txt
+# NOTE: openai-whisper requires ffmpeg — install via: brew install ffmpeg (macOS)
+#       or: sudo apt install ffmpeg (Linux/WSL)
+
+# ── Core Framework ────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── AI / LLM ──────────────────────────────────────────────────────────────────
+google-generativeai>=0.7.0    # Gemini 2.5 Flash (FREE tier at aistudio.google.com)
+
+# ── Resume Parsing ────────────────────────────────────────────────────────────
+pypdf>=4.2.0                  # PDF text extraction
+
+# ── Speech-to-Text ────────────────────────────────────────────────────────────
+openai-whisper>=20231117      # Local STT — base model (~145 MB, downloaded on first run)
+torch>=2.0.0                  # PyTorch backend for Whisper
+torchaudio>=2.0.0
+
+# ── Audio Recording ───────────────────────────────────────────────────────────
+sounddevice>=0.4.6            # Cross-platform microphone capture
+scipy>=1.12.0                 # scipy.io.wavfile for saving recordings
+numpy>=1.26.0                 # Audio buffer handling
